@@ -20,5 +20,5 @@
 | 11 | 15-10-2025 | 07 | Manajemen State dengan GetX | [Modul 11](https://drive.google.com/file/d/1zEKBauXy-yOvpEiSHdlbvVeXekkQO87s/view?usp=sharing) | [Program](https://github.com/IZZAZULFAATIKAH/Mobile_praktikum/tree/master/Modul%2011/tasbih_11) |
 | 12 | 25-10-2025 | 08 | Ujian Tengah Semester | [UTS](https://drive.google.com/file/d/16sd3eAWSaHkPU2noa0SYS0hRHPSOw308/view?usp=sharing) | [Program](https://github.com/IZZAZULFAATIKAH/UTS-MOBILE-PROGRAMMING-PRAKTIKUM/tree/main) |
 | 13 | 05-11-2025 | 09 | Akses Lokasi dengan GPS di Flutter | [Modul 12](https://drive.google.com/file/d/1d2E4D-IUlrJoLS5GAc7QuwRtLumClisY/view?usp=sharing) | [Program](#) |
-| 14 | 19-11-2025 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://drive.google.com/drive/folders/1jgQ8scNHDNW7UQHOECliqMRb5l-V_n0A?usp=sharing) | [Program](#) |
+| 14 | 19-11-2025 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://drive.google.com/file/d/1iUCzTZbEw_sU7jaaqEeg-QFupZCZ1S9d/view?usp=sharing) | [Program](#) |
 | 15 | 11-12-2025 | 11 | Ujian Akhir Semester | [UAS](#) | [Program](#) |
