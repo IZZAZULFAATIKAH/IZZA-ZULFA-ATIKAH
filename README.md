@@ -21,4 +21,4 @@
 | 12 | 25-10-2025 | 08 | Ujian Tengah Semester | [UTS](https://drive.google.com/file/d/16sd3eAWSaHkPU2noa0SYS0hRHPSOw308/view?usp=sharing) | [Program](https://github.com/IZZAZULFAATIKAH/UTS-MOBILE-PROGRAMMING-PRAKTIKUM/tree/main) |
 | 13 | 05-11-2025 | 09 | Akses Lokasi dengan GPS di Flutter | [Modul 12](https://drive.google.com/file/d/1d2E4D-IUlrJoLS5GAc7QuwRtLumClisY/view?usp=sharing) | [Program](https://github.com/IZZAZULFAATIKAH/Mobile_praktikum/tree/master/Modul%2012/lokasiflutter1) |
 | 14 | 19-11-2025 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://drive.google.com/file/d/1iUCzTZbEw_sU7jaaqEeg-QFupZCZ1S9d/view?usp=sharing) | [Program](https://github.com/IZZAZULFAATIKAH/Mobile_praktikum/tree/master/Modul%2013/flutter_crud_api) |
-| 15 | 11-12-2025 | 11 | Ujian Akhir Semester | [UAS](#) | [Program](https://github.com/IZZAZULFAATIKAH/UAS-MOBILE-PROGRAMMING-PRAKTIKUM) |
+| 15 | 11-12-2025 | 11 | Ujian Akhir Semester | [UAS](https://drive.google.com/file/d/1ti2VDLJF4aAvVG9sTOi0H3aiwpkAkthQ/view?usp=sharing) | [Program](https://github.com/IZZAZULFAATIKAH/UAS-MOBILE-PROGRAMMING-PRAKTIKUM) |
